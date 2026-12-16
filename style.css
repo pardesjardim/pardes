@@ -197,30 +197,26 @@ summary:focus-visible {
   text-align: center;
 }
 
-.aviso {
-  margin-bottom: 1.25rem;
-  padding: 0.3rem 0.9rem;
-  border-radius: 0.4rem;
-  background: var(--amarelo);
-  color: var(--verde-escuro);
-  font-size: 0.9rem;
-  font-weight: 600;
-}
-
 .hero-apoio {
   max-width: 34rem;
   margin: 1.5rem 0 2rem;
   font-size: 1.15rem;
 }
 
-.foto-hero {
-  display: block;
-  width: 100%;
+.hero-fotos {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
   max-width: 56rem;
   margin: clamp(2rem, 5vw, 3rem) auto 0;
-  aspect-ratio: 16 / 7;
+}
+
+.hero-fotos img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 4;
   object-fit: cover;
-  object-position: center 60%;
   border-radius: var(--arredondado);
 }
 
@@ -469,6 +465,76 @@ summary:focus-visible {
   cursor: pointer;
 }
 
+.pacotes-apoio {
+  margin: 0.75rem 0 2.5rem;
+}
+
+.pacotes {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+  margin-bottom: 2.5rem;
+}
+
+.pacote {
+  overflow: hidden;
+  border: 1px solid var(--verde-parede);
+  border-radius: var(--arredondado);
+  background: #fff;
+}
+
+.pacote header {
+  padding: 1.25rem 1.5rem;
+}
+
+.pacote-essencial header {
+  background: var(--verde-claro);
+}
+
+.pacote-pleno header {
+  background: var(--verde-parede);
+}
+
+.pacote-sublime header {
+  background: #E6D6B4;
+}
+
+.pacote h3 {
+  font-size: 1.35rem;
+}
+
+.pacote header p {
+  font-size: 0.95rem;
+}
+
+.pacote dl {
+  margin: 0;
+  padding: 0.5rem 1.5rem 1.25rem;
+}
+
+.pacote dl div {
+  padding: 1rem 0;
+  border-bottom: 1px solid rgba(46, 74, 36, 0.15);
+}
+
+.pacote dl div:last-child {
+  border-bottom: 0;
+}
+
+.pacote dt {
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.pacote dd {
+  margin: 0;
+  color: var(--verde-escuro);
+  font-family: var(--fonte-titulo);
+  font-size: clamp(1.9rem, 3.2vw, 2.4rem);
+  font-weight: 700;
+  line-height: 1.1;
+}
+
 .passos {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -706,6 +772,10 @@ details p {
     display: none;
   }
 
+  .pacotes {
+    grid-template-columns: 1fr;
+  }
+
   .menu {
     order: 3;
     flex-wrap: wrap;
@@ -713,10 +783,6 @@ details p {
     gap: 0.3rem 1.1rem;
     width: 100%;
     font-size: 0.95rem;
-  }
-
-  .foto-hero {
-    aspect-ratio: 4 / 3;
   }
 
 }
