@@ -12,7 +12,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bitter:wght@500..700&family=Work+Sans:wght@300..600&display=swap" rel="stylesheet">
-  
+
   <link rel="stylesheet" href="style.css">
 </head>
 
@@ -28,6 +28,7 @@
 
       <nav class="menu">
         <a href="#sobre">Sobre</a>
+        <a href="#acervo">Acervo</a>
         <a href="#galeria">Galeria</a>
         <a href="#perguntas">Perguntas</a>
         <a href="#contato">Contato</a>
@@ -133,6 +134,259 @@
       </div>
     </section>
 
+    <section class="secao faixa-verde-clara" id="acervo">
+      <div class="conteiner">
+        <h2>Nosso acervo</h2>
+        <p class="acervo-apoio">
+          Mesas, cadeiras, painéis e itens de decoração para montar a sua festa.
+          Toque em uma foto para ampliar.
+        </p>
+
+        <div class="filtros" role="group" aria-label="Filtrar o acervo por tipo">
+        <button class="filtro ativo" type="button" data-filtro="todos" aria-pressed="true">Tudo</button>
+        <button class="filtro" type="button" data-filtro="mesas" aria-pressed="false">Mesas e cadeiras</button>
+        <button class="filtro" type="button" data-filtro="paineis" aria-pressed="false">Painéis e cenário</button>
+        <button class="filtro" type="button" data-filtro="decoracao" aria-pressed="false">Decoração de mesa</button>
+        <button class="filtro" type="button" data-filtro="iluminacao" aria-pressed="false">Iluminação</button>
+        <button class="filtro" type="button" data-filtro="servir" aria-pressed="false">Para servir</button>
+        </div>
+
+        <p class="acervo-contagem" id="acervo-contagem" aria-live="polite">38 itens</p>
+
+        <ul class="acervo-grade grupo-fotos" id="acervo-grade">
+        <li data-categoria="mesas">
+          <a class="item-acervo abre-foto" href="imagens/acervo/01-mesa-redonda-toalha.jpg" data-legenda="Mesa redonda com toalha">
+            <img src="imagens/acervo/mini/01-mesa-redonda-toalha.jpg" alt="Mesa redonda com toalha" width="520" height="650" loading="lazy">
+            <span>Mesa redonda com toalha</span>
+          </a>
+        </li>
+        <li data-categoria="decoracao">
+          <a class="item-acervo abre-foto" href="imagens/acervo/02-estante-dourada-arco.jpg" data-legenda="Estante dourada em arco">
+            <img src="imagens/acervo/mini/02-estante-dourada-arco.jpg" alt="Estante dourada em arco" width="520" height="650" loading="lazy">
+            <span>Estante dourada em arco</span>
+          </a>
+        </li>
+        <li data-categoria="mesas">
+          <a class="item-acervo abre-foto" href="imagens/acervo/03-cadeiras-dobraveis-amarelas.jpg" data-legenda="Cadeiras dobráveis amarelas">
+            <img src="imagens/acervo/mini/03-cadeiras-dobraveis-amarelas.jpg" alt="Cadeiras dobráveis amarelas" width="520" height="650" loading="lazy">
+            <span>Cadeiras dobráveis amarelas</span>
+          </a>
+        </li>
+        <li data-categoria="paineis">
+          <a class="item-acervo abre-foto" href="imagens/acervo/04-cortina-com-luzinhas.jpg" data-legenda="Cortina com luzinhas">
+            <img src="imagens/acervo/mini/04-cortina-com-luzinhas.jpg" alt="Cortina com luzinhas" width="520" height="650" loading="lazy">
+            <span>Cortina com luzinhas</span>
+          </a>
+        </li>
+        <li data-categoria="paineis">
+          <a class="item-acervo abre-foto" href="imagens/acervo/05-cortinas-brancas.jpg" data-legenda="Cortinas brancas">
+            <img src="imagens/acervo/mini/05-cortinas-brancas.jpg" alt="Cortinas brancas" width="520" height="650" loading="lazy">
+            <span>Cortinas brancas</span>
+          </a>
+        </li>
+        <li data-categoria="paineis">
+          <a class="item-acervo abre-foto" href="imagens/acervo/06-letreiro-celebre-a-vida.jpg" data-legenda="Letreiro “Celebre a Vida”">
+            <img src="imagens/acervo/mini/06-letreiro-celebre-a-vida.jpg" alt="Letreiro “Celebre a Vida”" width="520" height="650" loading="lazy">
+            <span>Letreiro “Celebre a Vida”</span>
+          </a>
+        </li>
+        <li data-categoria="paineis">
+          <a class="item-acervo abre-foto" href="imagens/acervo/07-letreiro-happy-birthday.jpg" data-legenda="Letreiro “Happy Birthday”">
+            <img src="imagens/acervo/mini/07-letreiro-happy-birthday.jpg" alt="Letreiro “Happy Birthday”" width="520" height="650" loading="lazy">
+            <span>Letreiro “Happy Birthday”</span>
+          </a>
+        </li>
+        <li data-categoria="paineis">
+          <a class="item-acervo abre-foto" href="imagens/acervo/08-espelho-arco-madeira.jpg" data-legenda="Espelho em arco de madeira">
+            <img src="imagens/acervo/mini/08-espelho-arco-madeira.jpg" alt="Espelho em arco de madeira" width="520" height="650" loading="lazy">
+            <span>Espelho em arco de madeira</span>
+          </a>
+        </li>
+        <li data-categoria="mesas">
+          <a class="item-acervo abre-foto" href="imagens/acervo/09-mesa-redonda-preta.jpg" data-legenda="Mesa redonda preta">
+            <img src="imagens/acervo/mini/09-mesa-redonda-preta.jpg" alt="Mesa redonda preta" width="520" height="650" loading="lazy">
+            <span>Mesa redonda preta</span>
+          </a>
+        </li>
+        <li data-categoria="mesas">
+          <a class="item-acervo abre-foto" href="imagens/acervo/10-mesa-quadrada-preta.jpg" data-legenda="Mesa quadrada preta">
+            <img src="imagens/acervo/mini/10-mesa-quadrada-preta.jpg" alt="Mesa quadrada preta" width="520" height="650" loading="lazy">
+            <span>Mesa quadrada preta</span>
+          </a>
+        </li>
+        <li data-categoria="decoracao">
+          <a class="item-acervo abre-foto" href="imagens/acervo/11-cesto-de-palha.jpg" data-legenda="Cesto de palha">
+            <img src="imagens/acervo/mini/11-cesto-de-palha.jpg" alt="Cesto de palha" width="520" height="650" loading="lazy">
+            <span>Cesto de palha</span>
+          </a>
+        </li>
+        <li data-categoria="paineis">
+          <a class="item-acervo abre-foto" href="imagens/acervo/12-paineis-em-arco.jpg" data-legenda="Painéis em arco">
+            <img src="imagens/acervo/mini/12-paineis-em-arco.jpg" alt="Painéis em arco" width="520" height="650" loading="lazy">
+            <span>Painéis em arco</span>
+          </a>
+        </li>
+        <li data-categoria="paineis">
+          <a class="item-acervo abre-foto" href="imagens/acervo/13-painel-redondo.jpg" data-legenda="Painel redondo">
+            <img src="imagens/acervo/mini/13-painel-redondo.jpg" alt="Painel redondo" width="520" height="650" loading="lazy">
+            <span>Painel redondo</span>
+          </a>
+        </li>
+        <li data-categoria="decoracao">
+          <a class="item-acervo abre-foto" href="imagens/acervo/14-colunas-douradas.jpg" data-legenda="Colunas douradas">
+            <img src="imagens/acervo/mini/14-colunas-douradas.jpg" alt="Colunas douradas" width="520" height="650" loading="lazy">
+            <span>Colunas douradas</span>
+          </a>
+        </li>
+        <li data-categoria="paineis">
+          <a class="item-acervo abre-foto" href="imagens/acervo/15-arco-dourado.jpg" data-legenda="Arco dourado">
+            <img src="imagens/acervo/mini/15-arco-dourado.jpg" alt="Arco dourado" width="520" height="650" loading="lazy">
+            <span>Arco dourado</span>
+          </a>
+        </li>
+        <li data-categoria="paineis">
+          <a class="item-acervo abre-foto" href="imagens/acervo/16-aro-dourado.jpg" data-legenda="Aro dourado">
+            <img src="imagens/acervo/mini/16-aro-dourado.jpg" alt="Aro dourado" width="520" height="650" loading="lazy">
+            <span>Aro dourado</span>
+          </a>
+        </li>
+        <li data-categoria="paineis">
+          <a class="item-acervo abre-foto" href="imagens/acervo/17-arco-dourado-alto.jpg" data-legenda="Arco dourado alto">
+            <img src="imagens/acervo/mini/17-arco-dourado-alto.jpg" alt="Arco dourado alto" width="520" height="650" loading="lazy">
+            <span>Arco dourado alto</span>
+          </a>
+        </li>
+        <li data-categoria="mesas">
+          <a class="item-acervo abre-foto" href="imagens/acervo/18-cadeira-tiffany-preta.jpg" data-legenda="Cadeira Tiffany preta">
+            <img src="imagens/acervo/mini/18-cadeira-tiffany-preta.jpg" alt="Cadeira Tiffany preta" width="520" height="650" loading="lazy">
+            <span>Cadeira Tiffany preta</span>
+          </a>
+        </li>
+        <li data-categoria="mesas">
+          <a class="item-acervo abre-foto" href="imagens/acervo/19-cadeira-preta-moderna.jpg" data-legenda="Cadeira preta moderna">
+            <img src="imagens/acervo/mini/19-cadeira-preta-moderna.jpg" alt="Cadeira preta moderna" width="520" height="650" loading="lazy">
+            <span>Cadeira preta moderna</span>
+          </a>
+        </li>
+        <li data-categoria="iluminacao">
+          <a class="item-acervo abre-foto" href="imagens/acervo/20-iluminacao-de-efeito.jpg" data-legenda="Iluminação de efeito">
+            <img src="imagens/acervo/mini/20-iluminacao-de-efeito.jpg" alt="Iluminação de efeito" width="520" height="650" loading="lazy">
+            <span>Iluminação de efeito</span>
+          </a>
+        </li>
+        <li data-categoria="mesas">
+          <a class="item-acervo abre-foto" href="imagens/acervo/21-mesas-de-apoio-douradas.jpg" data-legenda="Mesas de apoio douradas">
+            <img src="imagens/acervo/mini/21-mesas-de-apoio-douradas.jpg" alt="Mesas de apoio douradas" width="520" height="650" loading="lazy">
+            <span>Mesas de apoio douradas</span>
+          </a>
+        </li>
+        <li data-categoria="mesas">
+          <a class="item-acervo abre-foto" href="imagens/acervo/22-cadeira-de-diretor-laranja.jpg" data-legenda="Cadeira de diretor laranja">
+            <img src="imagens/acervo/mini/22-cadeira-de-diretor-laranja.jpg" alt="Cadeira de diretor laranja" width="520" height="650" loading="lazy">
+            <span>Cadeira de diretor laranja</span>
+          </a>
+        </li>
+        <li data-categoria="mesas">
+          <a class="item-acervo abre-foto" href="imagens/acervo/23-espreguicadeiras-amarelas.jpg" data-legenda="Espreguiçadeiras amarelas">
+            <img src="imagens/acervo/mini/23-espreguicadeiras-amarelas.jpg" alt="Espreguiçadeiras amarelas" width="520" height="650" loading="lazy">
+            <span>Espreguiçadeiras amarelas</span>
+          </a>
+        </li>
+        <li data-categoria="mesas">
+          <a class="item-acervo abre-foto" href="imagens/acervo/24-mesa-de-apoio-girassois.jpg" data-legenda="Mesa de apoio com girassóis">
+            <img src="imagens/acervo/mini/24-mesa-de-apoio-girassois.jpg" alt="Mesa de apoio com girassóis" width="520" height="650" loading="lazy">
+            <span>Mesa de apoio com girassóis</span>
+          </a>
+        </li>
+        <li data-categoria="decoracao">
+          <a class="item-acervo abre-foto" href="imagens/acervo/25-suportes-dourados-para-doces.jpg" data-legenda="Suportes dourados para doces">
+            <img src="imagens/acervo/mini/25-suportes-dourados-para-doces.jpg" alt="Suportes dourados para doces" width="520" height="650" loading="lazy">
+            <span>Suportes dourados para doces</span>
+          </a>
+        </li>
+        <li data-categoria="iluminacao">
+          <a class="item-acervo abre-foto" href="imagens/acervo/26-lanternas-de-madeira.jpg" data-legenda="Lanternas de madeira">
+            <img src="imagens/acervo/mini/26-lanternas-de-madeira.jpg" alt="Lanternas de madeira" width="520" height="650" loading="lazy">
+            <span>Lanternas de madeira</span>
+          </a>
+        </li>
+        <li data-categoria="iluminacao">
+          <a class="item-acervo abre-foto" href="imagens/acervo/27-velas-de-led.jpg" data-legenda="Velas de LED">
+            <img src="imagens/acervo/mini/27-velas-de-led.jpg" alt="Velas de LED" width="520" height="650" loading="lazy">
+            <span>Velas de LED</span>
+          </a>
+        </li>
+        <li data-categoria="decoracao">
+          <a class="item-acervo abre-foto" href="imagens/acervo/28-vaso-de-flores-com-suporte.jpg" data-legenda="Vaso de flores com suporte">
+            <img src="imagens/acervo/mini/28-vaso-de-flores-com-suporte.jpg" alt="Vaso de flores com suporte" width="520" height="650" loading="lazy">
+            <span>Vaso de flores com suporte</span>
+          </a>
+        </li>
+        <li data-categoria="servir">
+          <a class="item-acervo abre-foto" href="imagens/acervo/29-bandejas-ovais-de-madeira.jpg" data-legenda="Bandejas ovais de madeira">
+            <img src="imagens/acervo/mini/29-bandejas-ovais-de-madeira.jpg" alt="Bandejas ovais de madeira" width="520" height="650" loading="lazy">
+            <span>Bandejas ovais de madeira</span>
+          </a>
+        </li>
+        <li data-categoria="servir">
+          <a class="item-acervo abre-foto" href="imagens/acervo/30-jogo-americano-de-renda.jpg" data-legenda="Jogo americano de renda">
+            <img src="imagens/acervo/mini/30-jogo-americano-de-renda.jpg" alt="Jogo americano de renda" width="520" height="650" loading="lazy">
+            <span>Jogo americano de renda</span>
+          </a>
+        </li>
+        <li data-categoria="decoracao">
+          <a class="item-acervo abre-foto" href="imagens/acervo/31-arranjo-em-cesto-vermelho.jpg" data-legenda="Arranjo de flores em cesto (vermelho e branco)">
+            <img src="imagens/acervo/mini/31-arranjo-em-cesto-vermelho.jpg" alt="Arranjo de flores em cesto (vermelho e branco)" width="520" height="650" loading="lazy">
+            <span>Arranjo de flores em cesto (vermelho e branco)</span>
+          </a>
+        </li>
+        <li data-categoria="decoracao">
+          <a class="item-acervo abre-foto" href="imagens/acervo/32-arranjo-em-cesto-rosa.jpg" data-legenda="Arranjo de flores em cesto (rosa e branco)">
+            <img src="imagens/acervo/mini/32-arranjo-em-cesto-rosa.jpg" alt="Arranjo de flores em cesto (rosa e branco)" width="520" height="650" loading="lazy">
+            <span>Arranjo de flores em cesto (rosa e branco)</span>
+          </a>
+        </li>
+        <li data-categoria="decoracao">
+          <a class="item-acervo abre-foto" href="imagens/acervo/33-vasos-e-bandejas-dourados.jpg" data-legenda="Vasos e bandejas dourados">
+            <img src="imagens/acervo/mini/33-vasos-e-bandejas-dourados.jpg" alt="Vasos e bandejas dourados" width="520" height="650" loading="lazy">
+            <span>Vasos e bandejas dourados</span>
+          </a>
+        </li>
+        <li data-categoria="decoracao">
+          <a class="item-acervo abre-foto" href="imagens/acervo/34-arranjos-em-vasos-dourados-rosa.jpg" data-legenda="Arranjos em vasos dourados (rosa)">
+            <img src="imagens/acervo/mini/34-arranjos-em-vasos-dourados-rosa.jpg" alt="Arranjos em vasos dourados (rosa)" width="520" height="650" loading="lazy">
+            <span>Arranjos em vasos dourados (rosa)</span>
+          </a>
+        </li>
+        <li data-categoria="decoracao">
+          <a class="item-acervo abre-foto" href="imagens/acervo/35-arranjos-em-vasos-dourados-vermelho.jpg" data-legenda="Arranjos em vasos dourados (vermelho)">
+            <img src="imagens/acervo/mini/35-arranjos-em-vasos-dourados-vermelho.jpg" alt="Arranjos em vasos dourados (vermelho)" width="520" height="650" loading="lazy">
+            <span>Arranjos em vasos dourados (vermelho)</span>
+          </a>
+        </li>
+        <li data-categoria="servir">
+          <a class="item-acervo abre-foto" href="imagens/acervo/36-rechaud.jpg" data-legenda="Rechaud">
+            <img src="imagens/acervo/mini/36-rechaud.jpg" alt="Rechaud" width="520" height="650" loading="lazy">
+            <span>Rechaud</span>
+          </a>
+        </li>
+        <li data-categoria="servir">
+          <a class="item-acervo abre-foto" href="imagens/acervo/37-rechauds-duplos.jpg" data-legenda="Rechauds duplos">
+            <img src="imagens/acervo/mini/37-rechauds-duplos.jpg" alt="Rechauds duplos" width="520" height="650" loading="lazy">
+            <span>Rechauds duplos</span>
+          </a>
+        </li>
+        <li data-categoria="decoracao">
+          <a class="item-acervo abre-foto" href="imagens/acervo/38-suportes-de-madeira-para-doces.jpg" data-legenda="Suportes de madeira para doces">
+            <img src="imagens/acervo/mini/38-suportes-de-madeira-para-doces.jpg" alt="Suportes de madeira para doces" width="520" height="650" loading="lazy">
+            <span>Suportes de madeira para doces</span>
+          </a>
+        </li>
+        </ul>
+
+      </div>
+    </section>
+
     <section class="secao faixa-amarela" id="reservar">
       <div class="conteiner">
         <h2>Como reservar é simples</h2>
@@ -160,25 +414,76 @@
     <section class="secao" id="galeria">
       <div class="conteiner">
         <h2>Um pouquinho do espaço</h2>
-        <p class="galeria-apoio">Mais fotos entram aqui assim que o espaço ficar pronto.</p>
+        <p class="galeria-apoio">Fotos e vídeos do Pardes. Toque em uma foto para ampliar.</p>
 
-        <div class="galeria-grade">
-          <figure class="item-grande aparece">
-            <img src="imagens/jardim.jpg" alt="Jardim gramado com caminho de pedrinhas e plantas ao fundo">
-            <figcaption>Jardim</figcaption>
+        <div class="galeria-mural grupo-fotos">
+          <figure class="aparece">
+            <a class="abre-foto" href="imagens/jardim.jpg" data-legenda="Jardim">
+              <img src="imagens/jardim.jpg" alt="Jardim gramado com caminho de pedrinhas e plantas ao fundo" width="1200" height="675" loading="lazy">
+              <figcaption>Jardim</figcaption>
+            </a>
           </figure>
 
-          <div class="em-breve verde item-pequeno aparece">
-            <span>Em breve</span>
-          </div>
+          <figure class="aparece">
+            <a class="abre-foto" href="imagens/espaco/espaco-01-area-coberta-espelhos.jpg" data-legenda="Área coberta com espelhos">
+              <img src="imagens/espaco/mini/espaco-01-area-coberta-espelhos.jpg" alt="Área coberta do Pardes com espelhos em arco na parede, espreguiçadeiras amarelas e mesa com cadeiras" width="720" height="960" loading="lazy">
+              <figcaption>Área coberta com espelhos</figcaption>
+            </a>
+          </figure>
 
-          <div class="em-breve amarelo item-pequeno aparece">
-            <span>Em breve</span>
-          </div>
+          <figure class="aparece">
+            <a class="abre-foto" href="imagens/espaco/espaco-02-decoracao-arco-de-baloes.jpg" data-legenda="Decoração de festa">
+              <img src="imagens/espaco/mini/espaco-02-decoracao-arco-de-baloes.jpg" alt="Decoração de festa com arco de balões, painel “Celebre a Vida”, mesas douradas e lanternas" width="720" height="954" loading="lazy">
+              <figcaption>Decoração de festa</figcaption>
+            </a>
+          </figure>
 
-          <figure class="item-grande aparece">
-            <img src="imagens/area-coberta.jpg" alt="Área coberta com parede verde, telhado de madeira e rede">
-            <figcaption>Área coberta</figcaption>
+          <figure class="aparece">
+            <a class="abre-foto" href="imagens/espaco/espaco-03-buffet-sucos.jpg" data-legenda="Mesa de buffet">
+              <img src="imagens/espaco/mini/espaco-03-buffet-sucos.jpg" alt="Mesa de buffet com sucos, salgados e arranjos de flores" width="720" height="1163" loading="lazy">
+              <figcaption>Mesa de buffet</figcaption>
+            </a>
+          </figure>
+
+          <figure class="aparece">
+            <a class="abre-foto" href="imagens/espaco/espaco-04-buffet-mesa.jpg" data-legenda="Buffet e doces">
+              <img src="imagens/espaco/mini/espaco-04-buffet-mesa.jpg" alt="Mesa de buffet com garrafas térmicas, doces e suportes de bolo" width="720" height="965" loading="lazy">
+              <figcaption>Buffet e doces</figcaption>
+            </a>
+          </figure>
+
+          <figure class="aparece">
+            <a class="abre-foto" href="imagens/espaco/espaco-05-espaco-buffet.jpg" data-legenda="Espaço buffet">
+              <img src="imagens/espaco/mini/espaco-05-espaco-buffet.jpg" alt="Imagem de divulgação do espaço buffet do Jardim Pardes, em Natal" width="720" height="900" loading="lazy">
+              <figcaption>Espaço buffet</figcaption>
+            </a>
+          </figure>
+
+          <figure class="aparece">
+            <a class="abre-foto" href="imagens/area-coberta.jpg" data-legenda="Área coberta e rede">
+              <img src="imagens/area-coberta.jpg" alt="Área coberta com parede verde, telhado de madeira e rede" width="1200" height="675" loading="lazy">
+              <figcaption>Área coberta e rede</figcaption>
+            </a>
+          </figure>
+        </div>
+
+        <h3 class="videos-titulo">Em vídeo</h3>
+
+        <div class="videos">
+          <figure class="video">
+            <video controls playsinline preload="none" poster="videos/passeio-pelo-espaco.jpg" width="540" height="960">
+              <source src="videos/passeio-pelo-espaco.mp4" type="video/mp4">
+              Seu navegador não consegue mostrar este vídeo.
+            </video>
+            <figcaption>Um passeio pelo espaço</figcaption>
+          </figure>
+
+          <figure class="video">
+            <video controls playsinline preload="none" poster="videos/pardes-a-noite.jpg" width="540" height="960">
+              <source src="videos/pardes-a-noite.mp4" type="video/mp4">
+              Seu navegador não consegue mostrar este vídeo.
+            </video>
+            <figcaption>O Pardes à noite</figcaption>
           </figure>
         </div>
       </div>
@@ -261,6 +566,18 @@
       <p>&copy; <span id="ano"></span> Pardes</p>
     </div>
   </footer>
+
+  <dialog class="ampliada" id="ampliada" aria-label="Foto ampliada">
+    <button class="fechar" id="ampliada-fechar" type="button" aria-label="Fechar">&times;</button>
+    <img id="ampliada-img" alt="">
+    <div class="ampliada-rodape">
+      <p class="ampliada-legenda" id="ampliada-legenda"></p>
+      <div class="ampliada-botoes">
+        <button type="button" id="ampliada-anterior" aria-label="Foto anterior">&lsaquo;</button>
+        <button type="button" id="ampliada-proxima" aria-label="Próxima foto">&rsaquo;</button>
+      </div>
+    </div>
+  </dialog>
 
   <a class="botao whatsapp-flutuante link-whatsapp" href="#contato"><img class="whatsapp" src="imagens/whatsapp.png" alt="">WhatsApp</a>
 

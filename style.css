@@ -302,6 +302,173 @@ summary:focus-visible {
 .tipos li:nth-child(4n + 3) { background: var(--verde-claro); }
 .tipos li:nth-child(4n + 4) { background: var(--amarelo-claro); }
 
+.acervo-apoio {
+  max-width: 38rem;
+  margin: 0.75rem 0 2rem;
+}
+
+.filtros {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.filtro {
+  padding: 0.45rem 1rem;
+  border: 1px solid var(--verde-folha);
+  border-radius: 0.4rem;
+  background: transparent;
+  color: var(--verde-escuro);
+  font: inherit;
+  font-size: 0.95rem;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.filtro:hover {
+  background: rgba(79, 111, 47, 0.12);
+}
+
+.filtro.ativo {
+  background: var(--verde-folha);
+  color: #fff;
+}
+
+.acervo-contagem {
+  margin: 1.25rem 0 1.5rem;
+  font-size: 0.95rem;
+}
+
+.acervo-grade {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(11rem, 1fr));
+  gap: 1.5rem 1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.acervo-grade li[hidden] {
+  display: none;
+}
+
+.item-acervo {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+}
+
+.item-acervo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  border-radius: var(--arredondado);
+  background: var(--verde-parede);
+  transition: transform 0.25s;
+}
+
+.item-acervo:hover img {
+  transform: translateY(-3px);
+}
+
+.item-acervo span {
+  display: block;
+  margin-top: 0.5rem;
+  color: var(--verde-escuro);
+  font-size: 0.95rem;
+  font-weight: 400;
+  line-height: 1.35;
+}
+
+.acervo-aviso {
+  margin-top: 2rem;
+  font-size: 0.9rem;
+}
+
+.filtro:focus-visible,
+.ampliada button:focus-visible {
+  outline: 3px solid var(--verde-folha);
+  outline-offset: 3px;
+}
+
+.ampliada {
+  width: min(92vw, 32rem);
+  max-height: 94vh;
+  padding: 0;
+  border: 0;
+  border-radius: var(--arredondado);
+  background: var(--fundo);
+  color: var(--texto);
+  overflow: hidden;
+}
+
+.ampliada::backdrop {
+  background: rgba(24, 32, 16, 0.8);
+}
+
+.ampliada img {
+  display: block;
+  width: 100%;
+  max-height: 72vh;
+  object-fit: contain;
+  background: var(--verde-claro);
+}
+
+.ampliada-rodape {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.9rem 1rem;
+}
+
+.ampliada-legenda {
+  color: var(--verde-escuro);
+  font-family: var(--fonte-titulo);
+  font-size: 1.1rem;
+  line-height: 1.3;
+}
+
+.ampliada-botoes {
+  display: flex;
+  flex: none;
+  gap: 0.5rem;
+}
+
+.ampliada-botoes button {
+  width: 2.6rem;
+  height: 2.6rem;
+  border: 1px solid var(--verde-folha);
+  border-radius: 0.4rem;
+  background: transparent;
+  color: var(--verde-escuro);
+  font-size: 1.5rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.ampliada-botoes button:hover {
+  background: rgba(79, 111, 47, 0.12);
+}
+
+.fechar {
+  position: absolute;
+  top: 0.6rem;
+  right: 0.6rem;
+  z-index: 1;
+  width: 2.4rem;
+  height: 2.4rem;
+  border: 0;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.92);
+  color: var(--verde-escuro);
+  font-size: 1.5rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
 .passos {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -332,63 +499,75 @@ summary:focus-visible {
   margin: 0.75rem 0 2.5rem;
 }
 
-.galeria-grade {
-  display: grid;
-  grid-template-columns: repeat(6, 1fr);
-  grid-auto-rows: clamp(13rem, 26vw, 19rem);
-  gap: 1.25rem;
+.galeria-mural {
+  column-count: 3;
+  column-gap: 1.25rem;
 }
 
-.item-grande {
-  grid-column: span 4;
-}
-
-.item-pequeno {
-  grid-column: span 2;
-}
-
-.galeria-grade figure {
+.galeria-mural figure {
   position: relative;
-  margin: 0;
+  margin: 0 0 1.25rem;
+  break-inside: avoid;
   overflow: hidden;
   border-radius: var(--arredondado);
 }
 
-.galeria-grade img {
+.galeria-mural a {
   display: block;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
+  color: inherit;
 }
 
-figcaption,
-.em-breve span {
-  padding: 0.25rem 0.8rem;
+.galeria-mural img {
+  display: block;
+  width: 100%;
+  height: auto;
+  transition: transform 0.3s;
+}
+
+.galeria-mural a:hover img {
+  transform: scale(1.03);
+}
+
+.galeria-mural figcaption {
+  position: absolute;
+  left: 0.9rem;
+  bottom: 0.9rem;
+  max-width: calc(100% - 1.8rem);
+  padding: 0.2rem 0.8rem;
   border-radius: 999px;
   background: var(--fundo);
   color: var(--verde-escuro);
   font-size: 0.9rem;
+  line-height: 1.35;
 }
 
-figcaption {
-  position: absolute;
-  left: 1rem;
-  bottom: 1rem;
+.videos-titulo {
+  margin: 3rem 0 1.5rem;
 }
 
-.em-breve {
+.videos {
   display: flex;
-  align-items: flex-end;
-  padding: 1.25rem;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+
+.video {
+  width: min(100%, 18rem);
+  margin: 0;
+}
+
+.video video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 9 / 16;
   border-radius: var(--arredondado);
+  background: #000;
 }
 
-.em-breve.verde {
-  background: var(--verde-parede);
-}
-
-.em-breve.amarelo {
-  background: var(--amarelo);
+.video figcaption {
+  margin-top: 0.6rem;
+  font-size: 0.95rem;
 }
 
 .lista-perguntas {
@@ -485,9 +664,9 @@ details p {
   transform: none;
 }
 
-.galeria-grade > :nth-child(2) { transition-delay: 0.1s; }
-.galeria-grade > :nth-child(3) { transition-delay: 0.2s; }
-.galeria-grade > :nth-child(4) { transition-delay: 0.3s; }
+.galeria-mural > :nth-child(2) { transition-delay: 0.1s; }
+.galeria-mural > :nth-child(3) { transition-delay: 0.2s; }
+.galeria-mural > :nth-child(4) { transition-delay: 0.3s; }
 
 @media (min-width: 90rem) {
   :root {
@@ -515,6 +694,10 @@ details p {
     grid-template-columns: 1fr;
     gap: 2rem;
   }
+
+  .galeria-mural {
+    column-count: 2;
+  }
 }
 
 @media (max-width: 48rem) {
@@ -536,15 +719,6 @@ details p {
     aspect-ratio: 4 / 3;
   }
 
-  .galeria-grade {
-    grid-template-columns: 1fr;
-    grid-auto-rows: 14rem;
-  }
-
-  .item-grande,
-  .item-pequeno {
-    grid-column: span 1;
-  }
 }
 
 @media (max-width: 30rem) {
@@ -572,11 +746,37 @@ details p {
     padding: 0.9rem 1.5rem;
     font-size: 1rem;
   }
+
+  .galeria-mural {
+    column-gap: 0.75rem;
+  }
+
+  .galeria-mural figure {
+    margin-bottom: 0.75rem;
+  }
+
+  .galeria-mural figcaption {
+    left: 0.5rem;
+    bottom: 0.5rem;
+    max-width: calc(100% - 1rem);
+    padding: 0.15rem 0.6rem;
+    font-size: 0.8rem;
+  }
+
+  .acervo-grade {
+    grid-template-columns: repeat(auto-fill, minmax(8.5rem, 1fr));
+    gap: 1.25rem 0.75rem;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
+  }
+
+  .item-acervo img,
+  .galeria-mural img {
+    transition: none;
   }
 
   .js .aparece {
