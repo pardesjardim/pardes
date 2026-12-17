@@ -10,8 +10,8 @@
   --amarelo-claro: #FBF4D9;
   --texto: #3E3426;
 
-  --fonte-titulo: "Bitter", Georgia, serif;
-  --fonte-texto: "Work Sans", system-ui, sans-serif;
+  --fonte-titulo: "Arvo", Georgia, serif;
+  --fonte-texto: "Lato", system-ui, sans-serif;
 
   --largura: 68rem;
   --arredondado: 0.6rem;
@@ -46,7 +46,7 @@ h1, h2, h3, p {
 
 h1, h2, h3 {
   font-family: var(--fonte-titulo);
-  font-weight: 400;
+  font-weight: 700;
   line-height: 1.2;
   color: var(--verde-escuro);
 }
@@ -125,6 +125,10 @@ summary:focus-visible {
 .botao .whatsapp {
   width: 1.5rem;
   height: auto;
+}
+
+.margin-bottom{
+  margin-bottom: 9px;
 }
 
 .botao-pequeno {
